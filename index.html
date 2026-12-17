@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renato Vivas Alejandro · AI Engineer</title>
+<meta name="description" content="AI Engineer: agentes de IA, LLMs y RAG. Sistemas multiagente con LangGraph, embeddings ajustados e inferencia en CPU con ONNX.">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">RV</a>
+  <nav>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#stack">Stack</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#contacto">Contacto</a>
+    <button id="theme" aria-label="Cambiar tema">◐</button>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <p class="kicker">Lima, Perú · Disponible para trabajo remoto</p>
+  <h1>Renato Vivas Alejandro</h1>
+  <h2>AI Engineer · Agentes de IA, LLMs y RAG</h2>
+  <p class="lead">Diseño y despliego agentes multiagente, sistemas RAG y aplicaciones con LLMs: desde el fine-tuning de embeddings hasta la API con streaming y la interfaz. Recién graduado en Ciencias de la Computación (UPC, quinto superior).</p>
+  <div class="cta">
+    <a class="btn primary" href="#proyectos">Ver proyectos</a>
+    <a class="btn" href="CV-Renato-Vivas-Alejandro.pdf">Descargar CV</a>
+    <a class="btn" href="https://github.com/RenatoVA">GitHub</a>
+  </div>
+</section>
+
+<section id="proyectos">
+  <h3 class="section">Proyectos</h3>
+
+  <article class="project">
+    <div class="media">
+      <video controls muted loop playsinline preload="none" poster="assets/ampara.jpg">
+        <source src="assets/ampara.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="body">
+      <p class="tag">Proyecto de tesis</p>
+      <h4>Ampara · RAG legal con embeddings ajustados</h4>
+      <p>Asistente que orienta sobre violencia familiar y contra la mujer en Perú, con respuestas fundamentadas y citas a las fuentes legales. Rechaza las preguntas fuera de dominio.</p>
+      <ul>
+        <li>Ajusté BGE-M3 para el dominio y lo comparé contra BM25, embeddings base e híbrido con reranker (198 preguntas de prueba, Recall@10).</li>
+        <li>Orquestación agéntica con LangGraph, backend FastAPI con streaming SSE y límite de uso por ventana deslizante.</li>
+        <li>Servicio de inferencia ONNX int8 optimizado para CPU, búsqueda vectorial en MongoDB Atlas, frontend React + Vite.</li>
+      </ul>
+      <table class="metrics" aria-label="Resultados de la ablación">
+        <thead><tr><th>Recuperación</th><th>Recall@10</th></tr></thead>
+        <tbody>
+          <tr><td>BM25</td><td>0.111</td></tr>
+          <tr><td>Embeddings base</td><td>0.626</td></tr>
+          <tr class="hl"><td>Embeddings ajustados</td><td>0.801</td></tr>
+          <tr><td>Ajustados + reranker</td><td>0.960</td></tr>
+        </tbody>
+      </table>
+      <p class="chips"><span>Python</span><span>LangGraph</span><span>FastAPI</span><span>ONNX</span><span>MongoDB Atlas</span><span>React</span></p>
+      <p class="links">
+        <a href="https://github.com/ampara-ai/backend">backend</a>
+        <a href="https://github.com/ampara-ai/model-service">model-service</a>
+        <a href="https://github.com/ampara-ai/data_collection_and_fine-tuning">fine-tuning</a>
+        <a href="https://github.com/ampara-ai/frontend">frontend</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="media">
+      <video controls muted loop playsinline preload="none" poster="assets/agentic.jpg">
+        <source src="assets/agentic.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="body">
+      <p class="tag">Agentes</p>
+      <h4>Agentic Data Analyst</h4>
+      <p>Agente analítico que perfila datasets tabulares, genera visualizaciones, segmenta y produce reportes. El demo usa DeepSeek Flash vía OpenRouter.</p>
+      <ul>
+        <li>Agente principal con tres subagentes especializados (LangGraph + Deep Agents), configurados por YAML.</li>
+        <li>Tools tipadas, memoria por hilo, workspaces aislados por usuario y gestión de artefactos.</li>
+        <li>Human-in-the-loop: acciones sensibles como exportar reportes o limpiar datos requieren aprobación.</li>
+        <li>API FastAPI con streaming SSE y cliente Streamlit.</li>
+      </ul>
+      <p class="chips"><span>LangGraph</span><span>Deep Agents</span><span>FastAPI</span><span>Pandas</span><span>Scikit-learn</span><span>Streamlit</span></p>
+      <p class="links"><a href="https://github.com/RenatoVA/Agentic-Data-Analyst">código</a></p>
+    </div>
+  </article>
+</section>
+
+<section id="stack">
+  <h3 class="section">Stack</h3>
+  <div class="grid">
+    <div><h5>Agentes y LLMs</h5><p>LangChain, LangGraph, Deep Agents, RAG, human-in-the-loop, optimización de tokens</p></div>
+    <div><h5>Fine-tuning e inferencia</h5><p>LoRA, QLoRA, Unsloth, Axolotl, ONNX, vLLM, Ollama, llama.cpp</p></div>
+    <div><h5>Backend</h5><p>Python, FastAPI, SSE, PostgreSQL, MongoDB, bases vectoriales</p></div>
+    <div><h5>ML y datos</h5><p>PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, Power BI</p></div>
+    <div><h5>Frontend</h5><p>React, Vite, TypeScript, React Native</p></div>
+    <div><h5>Herramientas</h5><p>Git, Linux, AWS/Azure/GCP (básico), Claude Code, Codex, Cursor, Spec-Driven Development</p></div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <h3 class="section">Experiencia</h3>
+  <ul class="timeline">
+    <li><span>Nov 2025 – Abr 2026</span><b>Compañía de Minas Buenaventura</b> · Practicante de Ciencia de Datos<br>Optimicé módulos geoestadísticos y automaticé su ejecución con agentes de IA integrados a los pipelines de datos geológicos.</li>
+    <li><span>Jun 2025 – Oct 2025</span><b>Valtx</b> · Practicante de Soluciones de Tecnología<br>Evalué casos de uso de IA generativa y diseñé prototipos y arquitecturas de agentes para automatizar procesos.</li>
+    <li><span>Mar 2024 – Oct 2024</span><b>Galatsy (startup)</b> · Desarrollador Front-End, React Native<br>Interfaces móviles con React Native y Expo, consumo de APIs REST e integración con la API de OpenAI.</li>
+  </ul>
+  <p class="note">Educación: Bachelor en Ciencias de la Computación, UPC (2026), quinto superior. Ganador del CTF UPC-HTB (nov 2024). Inglés B2.</p>
+</section>
+
+<section id="contacto">
+  <h3 class="section">Contacto</h3>
+  <p>Busco un rol de AI Engineer o full-stack de IA. Escríbeme:</p>
+  <p class="links big">
+    <a href="mailto:renato.vivas2001@gmail.com">renato.vivas2001@gmail.com</a>
+    <a href="https://linkedin.com/in/Renato-Vivas-Alejandro">LinkedIn</a>
+    <a href="https://github.com/RenatoVA">GitHub</a>
+    <a href="https://github.com/ampara-ai">ampara-ai</a>
+  </p>
+</section>
+</main>
+<footer>© 2026 Renato Vivas Alejandro</footer>
+<script src="script.js"></script>
+</body>
+</html>
